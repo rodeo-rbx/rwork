@@ -1,4 +1,4 @@
 [tools]
 bun = "latest"
-"ubi:rojo-rbx/rojo" = "7.7.0"
-"ubi:rodeo-rbx/darklua" = "v0.19.0-rodeo.5"
+"github:rojo-rbx/rojo" = "7.7.0"
+"github:rodeo-rbx/darklua" = "v0.19.0-rodeo.5"
